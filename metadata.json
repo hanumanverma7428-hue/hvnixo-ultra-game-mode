@@ -1,0 +1,6 @@
+{
+  "name": "HVNIXO Ultra Game Mode",
+  "description": "Precision Android gaming optimization utility with floating edge-swipe Game Assistant, Esports Mode, Voice Changer Studio, audio EQ presets, mistouch guard, and real-time hardware telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
